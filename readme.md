@@ -2,6 +2,8 @@
 
 Applying transfer learning using **EfficientNetB0** on the Food11 dataset with two approaches: Feature Extraction and Fine-Tuning. All experiments tracked with MLflow on DagsHub.
 
+🎓 *Tuwaiq Academy AI Bootcamp (2026)* · Notebook: [`food11_transfer_learning.ipynb`](food11_transfer_learning.ipynb)
+
 ---
 
 ## Dataset
